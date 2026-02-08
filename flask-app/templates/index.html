@@ -1,0 +1,15 @@
+{% extends 'layout.html' %}
+
+{% block body %}
+
+<div class="container home">
+    <div class="heading">
+        <h1 class="text-center text-light">Leaf Disease Detection</h1>
+        <form action="submit" method="POST">
+            <input type="file" name="leaf_img" id="leaf-img">
+            <button type="submit" class="btn my-btn">Predict Leaf Disease</button>
+        </form>
+    </div>
+</div>
+
+{% endblock body %}
